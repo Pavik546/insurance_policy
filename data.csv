@@ -1,0 +1,6 @@
+agentName,firstName,DOB,address,phone,state,zipCode,email,gender,userType,accountName,category_name,company_name,policyNumber,startDate,endDate
+Alex Morgan,John,1988-05-14,123 Maple St,555-0101,CA,90001,john.doe@example.com,Male,Active Client,John Doe Personal,Auto Insurance,State Farm,POL-1001,2026-01-01,2027-01-01
+Alex Morgan,John,1988-05-14,123 Maple St,555-0101,CA,90001,john.doe@example.com,Male,Active Client,John Doe Personal,Home Insurance,Allstate,POL-1002,2026-02-01,2027-02-01
+Sarah Jenkins,Emma,1992-11-22,456 Oak Ave,555-0102,TX,75001,emma.smith@example.com,Female,Active Client,Emma Smith Family,Health Insurance,Blue Cross,POL-1003,2026-03-15,2027-03-15
+David Lee,Michael,1985-08-03,789 Pine Rd,555-0103,NY,10001,michael.b@example.com,Male,Prospect,Michael Brown Corp,Life Insurance,MetLife,POL-1004,2026-04-01,2027-04-01
+Sarah Jenkins,Sophia,1995-02-19,321 Cedar Ln,555-0104,FL,33101,sophia.w@example.com,Female,Active Client,Sophia Wilson Account,Commercial Auto,Progressive,POL-1005,2026-05-10,2027-05-10
