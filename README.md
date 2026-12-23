@@ -73,7 +73,7 @@ insurance-policy-api/
 
 3. **Start the server**:
    ```bash
-   npm start
+   node server.js
    ```
    On startup, the server connects to MongoDB, ensures all Mongoose collections exist, starts the CPU monitor, and starts the message scheduler worker.
 
